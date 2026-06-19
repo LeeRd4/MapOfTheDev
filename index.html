@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Map of the dev</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <h1>Map of the dev</h1>
+</header>
+
+<div class="layout">
+
+  <!-- LISTE -->
+  <aside class="sidebar left">
+    <h2>Projets</h2>
+
+    <ul id="project-list">
+
+      <li class="project"
+          data-name="Faux Login"
+          data-desc="Lien vers un faux site de connection message : Call your PISO you've been hit by a smooth caramel"
+          data-date="12/06/2026"
+          data-author="Lucie RODA"
+          data-link="https://leerd4.github.io/login-jdlw/">
+        BeSmart login
+      </li>
+
+      <li class="project"
+          data-name="Cyber'Help"
+          data-desc="Page de conseils en sybersécurité"
+          data-date="15/06/2026"
+          data-author="Lucie RODA"
+          data-link="https://leerd4.github.io/CyberHelp/">
+        Cyber'Help conseils
+      </li>
+
+      <li class="project"
+          data-name="Flappy link"
+          data-desc="Page jeu pour voir qui a cliqué et qui ramènera les croissants"
+          data-date="15/06/2026"
+          data-author="Lucie RODA"
+          data-link="https://leerd4.github.io/Blessed-Cursed/">
+        Blessed-Cursed flappy
+      </li>
+
+      <li class="project"
+          data-name="Login à 5 flash"
+          data-desc="BeReady, le login lance 5 about:blank"
+          data-date="16/06/2026"
+          data-author="Lucie RODA"
+          data-link="https://leerd4.github.io/BeLogiin/">
+        BeReady, 5 flash
+      </li>
+
+
+
+    </ul>
+  </aside>
+
+  <!-- CONTENU -->
+  <main class="content">
+
+    <div id="empty-state">
+      Clique sur un projet
+    </div>
+
+    <div id="project-info" class="hidden">
+      <h2 id="proj-title"></h2>
+      <p id="proj-desc"></p>
+      <p><strong>Date :</strong> <span id="proj-date"></span></p>
+      <p><strong>Auteur :</strong> <span id="proj-author"></span></p>
+
+      <a id="proj-link" href="#" target="_blank">
+        Ouvrir le projet
+      </a>
+    </div>
+
+  </main>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

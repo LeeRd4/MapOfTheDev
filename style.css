@@ -1,0 +1,160 @@
+:root {
+  
+ --bg: #0d021f;        
+  --panel: #1b063a;     
+  --border: #7b2cbf;    
+  --text: #f3e8ff;      
+  --muted: #cdb4db;     
+  --accent: #9d4edd; 
+
+  --radius: 14px;
+}
+
+/* RESET */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* ===== TOPBAR ===== */
+.topbar {
+  height: 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+  background: var(--panel);
+  border-bottom: 1px solid var(--border);
+}
+
+/* ===== LAYOUT ===== */
+.layout {
+  display: grid;
+  grid-template-columns: 240px 1fr 300px;
+  height: calc(100vh - 60px);
+}
+
+/* ===== SIDEBARS ===== */
+.sidebar {
+  background: var(--panel);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar.left {
+  border-right: 1px solid var(--border);
+}
+
+.sidebar.right {
+  border-left: 1px solid var(--border);
+}
+
+.sidebar h2 {
+  margin-bottom: 10px;
+}
+
+/* ===== LISTE PROJETS ===== */
+#project-list {
+  flex: 1;
+  list-style: none;
+}
+
+#project-list li {
+  padding: 8px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+#project-list li:hover {
+  background: var(--accent);
+}
+
+/* ===== CONTENU ===== */
+.content {
+  position: relative;
+  padding: 10px;
+}
+
+.project {
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 8px;
+}
+
+.project:hover {
+  background: var(--accent);
+}
+
+#proj-link {
+  display: inline-block;
+  margin-top: 10px;
+  text-decoration: none;
+  padding: 8px;
+  background: var(--accent);
+  color: white;
+  border-radius: 8px;
+}
+
+#project-info {
+  background: var(--panel);
+  padding: 20px;
+  border-radius: var(--radius);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+#project-info h2 {
+  margin-bottom: 10px;
+}
+
+#open-project {
+  margin-top: 10px;
+  width: fit-content;
+}
+
+#empty-state {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: var(--muted);
+  pointer-events: none;
+}
+
+
+/* ===== FORM ===== */
+
+.project-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+
+
+/* ===== MODAL ===== */
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  display: none;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal.active {
+  display: flex;
+}
+
+/* ===== UTILS ===== */
+.hidden {
+  display: none !important;
+}
